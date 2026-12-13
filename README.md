@@ -9,7 +9,7 @@ A small Python script that cleans up your Downloads folder by moving files into 
 - Leaves subfolders and unrecognised file types untouched
 
 ## How to run
-Requires Python 3. 
+Requires Python 3.  
 
     python sort_downloads.py
 
