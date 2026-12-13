@@ -1,4 +1,4 @@
-# Download Sorter
+# Download File Organizer
 
 A small Python script that tidies your Downloads folder by moving files into folders based on their type.
 
