@@ -1,6 +1,6 @@
 # Download File Organizer
 
-A small Python script that tidies your Downloads folder by moving files into folders based on their type.
+A small Python script that cleans up your Downloads folder by moving files into folders based on their type.
 
 ## Features
 - Sorts files into Video, Music, Images and Documents
